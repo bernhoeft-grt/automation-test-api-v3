@@ -1,0 +1,20 @@
+{
+  "status_code": 400,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "vary": "Accept-Encoding",
+    "content-encoding": "gzip",
+    "x-cloud-trace-context": "c8274b6fb22a5316cb500b21e08e162b",
+    "date": "Mon, 30 Nov 2026 12:10:24 GMT",
+    "server": "Google Frontend",
+    "Via": "1.1 google",
+    "Alt-Svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "Transfer-Encoding": "chunked"
+  },
+  "body": {
+    "Mensagens": [
+      "[SistemaClassificador] - Não é possível trocar o sistema classificador BexAI pois existem objetos de análise vinculados a este tipo específico."
+    ]
+  },
+  "elapsed_seconds": 0.212416
+}
