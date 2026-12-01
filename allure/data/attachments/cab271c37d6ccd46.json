@@ -1,0 +1,95 @@
+{
+  "status_code": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "vary": "Accept-Encoding",
+    "api-supported-versions": "1.0",
+    "content-encoding": "gzip",
+    "date": "Tue, 01 Dec 2026 12:14:48 GMT",
+    "server": "Google Frontend",
+    "Via": "1.1 google",
+    "Alt-Svc": "h3=\":443\"; ma=2592000",
+    "Transfer-Encoding": "chunked"
+  },
+  "body": {
+    "Dados": [
+      {
+        "Id": 1000000327,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1778525175746"
+      },
+      {
+        "Id": 1000000328,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1794503058587"
+      },
+      {
+        "Id": 1000000329,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1778611801648"
+      },
+      {
+        "Id": 1000000330,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1792524212128"
+      },
+      {
+        "Id": 1000000331,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1794567797528"
+      },
+      {
+        "Id": 1000000332,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1776977375555"
+      },
+      {
+        "Id": 1000000333,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1779224389790"
+      },
+      {
+        "Id": 1000000334,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "VEICULOS"
+      },
+      {
+        "Id": 1000000335,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA PRÉ-PRODUÇÃO"
+      },
+      {
+        "Id": 1000000336,
+        "Ativo": true,
+        "Tipo": false,
+        "DescricaoGrupoArea": "GRUPO ÁREA PRÉ-PRODUÇÃO"
+      },
+      {
+        "Id": 1000000337,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "24042026TESTE21"
+      },
+      {
+        "Id": 1000000338,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1779731788919"
+      }
+    ],
+    "QuantidadeTotal": 12,
+    "Paginas": 1,
+    "Quantidade": 12,
+    "Pagina": 1
+  },
+  "elapsed_seconds": 0.209883
+}
