@@ -1,0 +1,11 @@
+{
+  "Dados": {
+    "Id": 1000000007,
+    "Ativo": true,
+    "Descricao": "Teste regre 604",
+    "Temporario": false,
+    "ValidarCPF": true,
+    "ValidarRG": true,
+    "Veiculo": false
+  }
+}
