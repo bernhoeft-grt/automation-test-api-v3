@@ -1,0 +1,95 @@
+{
+  "status_code": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "vary": "Accept-Encoding",
+    "api-supported-versions": "1.0",
+    "content-encoding": "gzip",
+    "date": "Wed, 09 Dec 2026 18:12:15 GMT",
+    "server": "Google Frontend",
+    "Via": "1.1 google",
+    "Alt-Svc": "h3=\":443\"; ma=2592000",
+    "Transfer-Encoding": "chunked"
+  },
+  "body": {
+    "Dados": [
+      {
+        "Id": 1000000339,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1782926155826",
+        "AmostragemFerias": 0,
+        "TipoAmostragemFerias": "Porcentagem",
+        "AmostraGarantidaAdmissao": false,
+        "AmostraGarantidaDemissao": false,
+        "AmostraGarantidaAtivos": false,
+        "AmostraGarantidaFerias": false
+      },
+      {
+        "Id": 1000000340,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1793270923612",
+        "AmostragemFerias": 0,
+        "TipoAmostragemFerias": "Porcentagem",
+        "AmostraGarantidaAdmissao": false,
+        "AmostraGarantidaDemissao": false,
+        "AmostraGarantidaAtivos": false,
+        "AmostraGarantidaFerias": false
+      },
+      {
+        "Id": 1000000341,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1787513697406",
+        "AmostragemFerias": 0,
+        "TipoAmostragemFerias": "Porcentagem",
+        "AmostraGarantidaAdmissao": false,
+        "AmostraGarantidaDemissao": false,
+        "AmostraGarantidaAtivos": false,
+        "AmostraGarantidaFerias": false
+      },
+      {
+        "Id": 1000000342,
+        "Ativo": true,
+        "Tipo": false,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1780600763127",
+        "AmostragemFerias": 0,
+        "TipoAmostragemFerias": "Porcentagem",
+        "AmostraGarantidaAdmissao": true,
+        "AmostraGarantidaDemissao": false,
+        "AmostraGarantidaAtivos": false,
+        "AmostraGarantidaFerias": false
+      },
+      {
+        "Id": 1000000343,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA PRÉ-PRODUÇÃO",
+        "AmostragemFerias": 0,
+        "TipoAmostragemFerias": "Porcentagem",
+        "AmostraGarantidaAdmissao": false,
+        "AmostraGarantidaDemissao": false,
+        "AmostraGarantidaAtivos": false,
+        "AmostraGarantidaFerias": false
+      },
+      {
+        "Id": 1000000344,
+        "Ativo": true,
+        "Tipo": false,
+        "DescricaoGrupoArea": "GRUPO ÁREA PRÉ-PRODUÇÃO",
+        "AmostragemFerias": 0,
+        "TipoAmostragemFerias": "Porcentagem",
+        "AmostraGarantidaAdmissao": false,
+        "AmostraGarantidaDemissao": false,
+        "AmostraGarantidaAtivos": false,
+        "AmostraGarantidaFerias": false
+      }
+    ],
+    "QuantidadeTotal": 6,
+    "Paginas": 1,
+    "Quantidade": 6,
+    "Pagina": 1
+  },
+  "elapsed_seconds": 0.165468
+}
