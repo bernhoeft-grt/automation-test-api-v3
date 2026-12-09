@@ -1,0 +1,80 @@
+{
+  "Dados": [
+    {
+      "Id": 1000000339,
+      "Ativo": true,
+      "Tipo": true,
+      "DescricaoGrupoArea": "GRUPO ÁREA QA 1782926155826",
+      "AmostragemFerias": 0,
+      "TipoAmostragemFerias": "Porcentagem",
+      "AmostraGarantidaAdmissao": false,
+      "AmostraGarantidaDemissao": false,
+      "AmostraGarantidaAtivos": false,
+      "AmostraGarantidaFerias": false
+    },
+    {
+      "Id": 1000000340,
+      "Ativo": true,
+      "Tipo": true,
+      "DescricaoGrupoArea": "GRUPO ÁREA QA 1793270923612",
+      "AmostragemFerias": 0,
+      "TipoAmostragemFerias": "Porcentagem",
+      "AmostraGarantidaAdmissao": false,
+      "AmostraGarantidaDemissao": false,
+      "AmostraGarantidaAtivos": false,
+      "AmostraGarantidaFerias": false
+    },
+    {
+      "Id": 1000000341,
+      "Ativo": true,
+      "Tipo": true,
+      "DescricaoGrupoArea": "GRUPO ÁREA QA 1787513697406",
+      "AmostragemFerias": 0,
+      "TipoAmostragemFerias": "Porcentagem",
+      "AmostraGarantidaAdmissao": false,
+      "AmostraGarantidaDemissao": false,
+      "AmostraGarantidaAtivos": false,
+      "AmostraGarantidaFerias": false
+    },
+    {
+      "Id": 1000000342,
+      "Ativo": true,
+      "Tipo": false,
+      "DescricaoGrupoArea": "GRUPO ÁREA QA 1780600763127",
+      "AmostragemFerias": 0,
+      "TipoAmostragemFerias": "Porcentagem",
+      "AmostraGarantidaAdmissao": true,
+      "AmostraGarantidaDemissao": false,
+      "AmostraGarantidaAtivos": false,
+      "AmostraGarantidaFerias": false
+    },
+    {
+      "Id": 1000000343,
+      "Ativo": true,
+      "Tipo": true,
+      "DescricaoGrupoArea": "GRUPO ÁREA PRÉ-PRODUÇÃO",
+      "AmostragemFerias": 0,
+      "TipoAmostragemFerias": "Porcentagem",
+      "AmostraGarantidaAdmissao": false,
+      "AmostraGarantidaDemissao": false,
+      "AmostraGarantidaAtivos": false,
+      "AmostraGarantidaFerias": false
+    },
+    {
+      "Id": 1000000344,
+      "Ativo": true,
+      "Tipo": false,
+      "DescricaoGrupoArea": "GRUPO ÁREA PRÉ-PRODUÇÃO",
+      "AmostragemFerias": 0,
+      "TipoAmostragemFerias": "Porcentagem",
+      "AmostraGarantidaAdmissao": false,
+      "AmostraGarantidaDemissao": false,
+      "AmostraGarantidaAtivos": false,
+      "AmostraGarantidaFerias": false
+    }
+  ],
+  "QuantidadeTotal": 6,
+  "Paginas": 1,
+  "Quantidade": 6,
+  "Pagina": 1
+}

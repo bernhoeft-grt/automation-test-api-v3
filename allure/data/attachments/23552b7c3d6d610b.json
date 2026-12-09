@@ -1,0 +1,26 @@
+{
+  "Dados": {
+    "Id": 1000000339,
+    "Ativo": true,
+    "Tipo": true,
+    "FaixaInicio": 1,
+    "FaixaFinal": 100,
+    "AmostragemSolicitacao": 100,
+    "TipoAmostragemSolicitacao": "Porcentagem",
+    "AmostragemAdmissao": 10,
+    "TipoAmostragemAdmissao": "Porcentagem",
+    "AmostragemDemissao": 10,
+    "TipoAmostragemDemissao": "Porcentagem",
+    "AmostragemAtivos": 5,
+    "TipoAmostragemAtivos": "Porcentagem",
+    "AmostragemFerias": 0,
+    "TipoAmostragemFerias": "Porcentagem",
+    "AmostraGarantidaAdmissao": false,
+    "AmostraGarantidaDemissao": false,
+    "AmostraGarantidaAtivos": false,
+    "AmostraGarantidaFerias": false,
+    "AmostragemMinimo": 1,
+    "AmostragemMaxima": 50,
+    "GrupoAreaId": 1000000386
+  }
+}
