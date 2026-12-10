@@ -1,0 +1,32 @@
+{
+  "Dados": [
+    {
+      "Id": 1000000341,
+      "Ativo": true,
+      "Tipo": true,
+      "DescricaoGrupoArea": "GRUPO ÁREA QA 1787513697406"
+    },
+    {
+      "Id": 1000000342,
+      "Ativo": true,
+      "Tipo": false,
+      "DescricaoGrupoArea": "GRUPO ÁREA QA 1780600763127"
+    },
+    {
+      "Id": 1000000343,
+      "Ativo": true,
+      "Tipo": true,
+      "DescricaoGrupoArea": "GRUPO ÁREA PRÉ-PRODUÇÃO"
+    },
+    {
+      "Id": 1000000344,
+      "Ativo": true,
+      "Tipo": false,
+      "DescricaoGrupoArea": "GRUPO ÁREA PRÉ-PRODUÇÃO"
+    }
+  ],
+  "QuantidadeTotal": 4,
+  "Paginas": 1,
+  "Quantidade": 4,
+  "Pagina": 1
+}
