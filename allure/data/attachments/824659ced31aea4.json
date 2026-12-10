@@ -1,0 +1,77 @@
+{
+  "status_code": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "vary": "Accept-Encoding",
+    "api-supported-versions": "1.0",
+    "content-encoding": "gzip",
+    "date": "Thu, 10 Dec 2026 18:11:00 GMT",
+    "server": "Google Frontend",
+    "Via": "1.1 google",
+    "Alt-Svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "Transfer-Encoding": "chunked"
+  },
+  "body": {
+    "Dados": [
+      {
+        "Id": 1000000334,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "VEICULOS"
+      },
+      {
+        "Id": 1000000335,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA PRÉ-PRODUÇÃO"
+      },
+      {
+        "Id": 1000000336,
+        "Ativo": true,
+        "Tipo": false,
+        "DescricaoGrupoArea": "GRUPO ÁREA PRÉ-PRODUÇÃO"
+      },
+      {
+        "Id": 1000000337,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "24042026TESTE21"
+      },
+      {
+        "Id": 1000000338,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1779731788919"
+      },
+      {
+        "Id": 1000000339,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1782926155826"
+      },
+      {
+        "Id": 1000000340,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1793270923612"
+      },
+      {
+        "Id": 1000000341,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1787513697406"
+      },
+      {
+        "Id": 1000000342,
+        "Ativo": true,
+        "Tipo": true,
+        "DescricaoGrupoArea": "GRUPO ÁREA QA 1791676399006"
+      }
+    ],
+    "QuantidadeTotal": 9,
+    "Paginas": 1,
+    "Quantidade": 9,
+    "Pagina": 1
+  },
+  "elapsed_seconds": 0.215949
+}
